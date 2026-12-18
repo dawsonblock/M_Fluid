@@ -7,11 +7,6 @@ permissions:
   contents: read
 
 on:
-  push:
-    branches: [main, dev]
-  pull_request:
-    branches: [main, dev]
-    types: [opened, synchronize, reopened, labeled]
   workflow_dispatch:
 
 concurrency:
